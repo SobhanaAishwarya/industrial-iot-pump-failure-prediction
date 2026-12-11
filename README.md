@@ -95,4 +95,4 @@ columns dynamically, and `src/data_loader.py` maps `machine_status`
 
 ---
 
-© 2026 Kantapalli Sobhana Aishwarya. All rights reserved. Shared for portfolio viewing; please ask before reusing.
+© 2026 Kantapalli Sobhana Aishwarya. All rights reserved. Shared for portfolio viewing only; copying, reuse or redistribution without written permission is not allowed. See [LICENSE](LICENSE).
